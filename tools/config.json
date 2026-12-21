@@ -1,0 +1,33 @@
+{
+ "n": 3317,
+ "name": "Fractions Visual Builder",
+ "function": "builds fractions visually: perimeter, area, copies and diagonal at any scale",
+ "palette": "#34d399",
+ "layout": "ledger",
+ "port": 33170,
+ "defaults": [
+  1.0,
+  4.0,
+  100.0,
+  25.0
+ ],
+ "result": [
+  4.0,
+  1.0,
+  5.0,
+  1.41
+ ],
+ "inputs": [
+  "Side / radius",
+  "Copies to build",
+  "Scale (%)",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Perimeter (one)",
+  "Area (one)",
+  "Total area with margin",
+  "Diagonal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 L60 14 A46 46 0 0 1 100 82 Z\" fill=\"#34d399\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"6\"/></svg>"
+}
